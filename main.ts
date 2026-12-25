@@ -1,3 +1,12 @@
+function level4 () {
+    tiles.setCurrentTilemap(tilemap`lvl4`)
+    tiles.placeOnTile(mySprite, tiles.getTileLocation(0, 0))
+}
+function jumpStep () {
+    mySprite.vy = -200
+    pause(100)
+    mySprite.vx = 100
+}
 function level1 () {
     tiles.setCurrentTilemap(tilemap`lvl1`)
 }
@@ -5,9 +14,7 @@ scene.onOverlapTile(SpriteKind.Player, sprites.jewels.jewel6, function (sprite, 
     game.gameOver(true)
 })
 controller.A.onEvent(ControllerButtonEvent.Pressed, function () {
-    if (mySprite.isHittingTile(CollisionDirection.Bottom)) {
-        mySprite.vy = -200
-    }
+    jumpStep()
 })
 function level3 () {
     tiles.setCurrentTilemap(tilemap`lvl3`)
