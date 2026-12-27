@@ -41,7 +41,7 @@ scene.onOverlapTile(SpriteKind.Player, sprites.jewels.jewel4, function (sprite, 
 scene.onOverlapTile(SpriteKind.Player, sprites.jewels.jewel1, function (sprite, location) {
     level2()
 })
-scene.onOverlapTile(SpriteKind.Player, sprites.jewels.jewel3, function (sprite, location) {
+scene.onOverlapTile(SpriteKind.Player, sprites.jewels.jewel5, function (sprite, location) {
     game.gameOver(true)
 })
 let mySprite: Sprite = null
@@ -76,4 +76,4 @@ mySprite = sprites.create(img`
 mySprite.ay = 400
 mySprite.vx = 100
 scene.cameraFollowSprite(mySprite)
-level5()
+level1()
